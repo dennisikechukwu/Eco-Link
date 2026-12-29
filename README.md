@@ -351,3 +351,7 @@ Rotating savings circles already manage billions of naira annually in Nigeria. T
 ---
 
 *EcoLink · Next.js 16 · React 19 · Tailwind CSS v4 · Squad API*
+
+## Author
+
+Built by [Dennis Ikechukwu](https://github.com/dennisikechukwu) · [dennislab.me](https://www.dennislab.me)
